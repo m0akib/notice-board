@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-14T06:40:16.608Z",
+  "fetchedAt": "2026-12-14T15:49:45.730Z",
   "notices": [
     {
       "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
@@ -34,6 +34,13 @@
       "publishedAt": "2026-11-26",
       "deadline": "2026-12-30",
       "category": "job"
+    },
+    {
+      "title": "List of primarily selected candidates For Viva Voce & Schedule of Viva Voce for the post of Senior Officer (Assistant Programmer)-(Job ID: 25106) of 05 Banks and 02 financial Institution.",
+      "url": "https://erecruitment.bb.org.bd/career/20261214_bscs_386_1797246599.pdf",
+      "publishedAt": "2026-12-14",
+      "deadline": "2027-01-14",
+      "category": "result"
     },
     {
       "title": "Schedule of MCQ Test and Exam Content with Mark Distribution for the Post of Officer (General) (Grade-10) (Job ID: 26102) of 07 Banks & 2 FIs",
