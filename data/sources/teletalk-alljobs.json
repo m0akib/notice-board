@@ -1,8 +1,207 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-08T09:39:54.259Z",
+  "fetchedAt": "2026-12-14T06:40:22.799Z",
   "notices": [
+    {
+      "title": "DC Office Chandpur ( DCCHANDPUR )",
+      "organization": "DC Office Chandpur ( DCCHANDPUR )",
+      "url": "https://dcchandpur.teletalk.com.bd/",
+      "publishedAt": "2026-12-17",
+      "deadline": "2027-01-15",
+      "vacancies": 4,
+      "positions": 1,
+      "jobTitles": [
+        "Office Assistant Cum Computer Typist"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "DC Office Shariatpur(DCSHARIATPUR)",
+      "organization": "DC Office Shariatpur(DCSHARIATPUR)",
+      "url": "https://dcshariatpur.teletalk.com.bd/",
+      "publishedAt": "2026-12-15",
+      "deadline": "2027-01-04",
+      "vacancies": 26,
+      "positions": 6,
+      "jobTitles": [
+        "Cleaner",
+        "Security Guard",
+        "Office Support Staff",
+        "Accounts Assistant",
+        "Office Assistant Cum-Computer Typist",
+        "Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "RPCL-NORINCO INTL POWER LIMITED (RNPL)",
+      "organization": "RPCL-NORINCO INTL POWER LIMITED (RNPL)",
+      "url": "https://rnpl.teletalk.com.bd/",
+      "publishedAt": "2026-12-14",
+      "deadline": "2027-01-13",
+      "vacancies": 7,
+      "positions": 7,
+      "jobTitles": [
+        "Office Assistant (ICT)",
+        "Junior Assistant Manager (HR)",
+        "Junior Assistant Manager (EHS)",
+        "Assistant Manager (EHS)",
+        "Assistant Engineer (ICT)",
+        "Assistant Engineer (Civil)",
+        "Sub-Divisional Engineer (Civil)"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Deputy Commissioner Office, Noakhali (DCNOAKHALI)",
+      "organization": "Deputy Commissioner Office, Noakhali (DCNOAKHALI)",
+      "url": "http://dcnoakhali.teletalk.com.bd/",
+      "publishedAt": "2026-12-15",
+      "deadline": "2027-01-14",
+      "vacancies": 5,
+      "positions": 2,
+      "jobTitles": [
+        "Office Assistant- Cum- Computer Typist",
+        "Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Office of the Superintendent of Police Bandarban Hill District(SPBANDARBAN)",
+      "organization": "Office of the Superintendent of Police Bandarban Hill District(SPBANDARBAN)",
+      "url": "https://spbandarban.teletalk.com.bd/index.php",
+      "publishedAt": "2026-12-13",
+      "deadline": "2027-01-18",
+      "vacancies": 2,
+      "positions": 2,
+      "jobTitles": [
+        "Office Assistant-cum-Computer Typist",
+        "Compounder"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Ministry Of Land( MINLANDIR)",
+      "organization": "Ministry Of Land( MINLANDIR)",
+      "url": "https://minlandir.teletalk.com.bd/",
+      "publishedAt": "2026-12-13",
+      "deadline": "2027-01-12",
+      "vacancies": 302,
+      "positions": 1,
+      "jobTitles": [
+        "Surveyor"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "DC Office khagrachhari ( DCKC )",
+      "organization": "DC Office khagrachhari ( DCKC )",
+      "url": "http://dckc.teletalk.com.bd/dckc_2024_2026/",
+      "publishedAt": "2026-12-13",
+      "deadline": "2027-01-02",
+      "vacancies": 12,
+      "positions": 1,
+      "jobTitles": [
+        "Office Sahayok"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Health Engineering Department (HED)",
+      "organization": "Health Engineering Department (HED)",
+      "url": "https://hed.teletalk.com.bd/",
+      "publishedAt": "2026-12-10",
+      "deadline": "2026-12-31",
+      "vacancies": 112,
+      "positions": 6,
+      "jobTitles": [
+        "Office Assistant",
+        "Driver",
+        "Office Assistant-cum-Computer Typist",
+        "Upper Division Assistant",
+        "Stenographer-cum-Computer Operator",
+        "Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Directorate of Madrasha Education(DME)",
+      "organization": "Directorate of Madrasha Education(DME)",
+      "url": "https://dme.teletalk.com.bd/dme_2026/",
+      "publishedAt": "2026-12-10",
+      "deadline": "2026-12-31",
+      "vacancies": 6,
+      "positions": 5,
+      "jobTitles": [
+        "Office Support Staff",
+        "Driver",
+        "Computer Operator Cum Lab Assistant",
+        "Upper Division Assistant",
+        "Administrative Officer"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Tax Zone-8 (TAX8)",
+      "organization": "Tax Zone-8 (TAX8)",
+      "url": "https://tax8.teletalk.com.bd/",
+      "publishedAt": "2026-12-10",
+      "deadline": "2026-12-30",
+      "vacancies": 45,
+      "positions": 6,
+      "jobTitles": [
+        "Office Support Staff",
+        "Driver",
+        "Office Assistant Cum-Computer Typist",
+        "Stenotypist-Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Bangladesh Competition Commission(CCB)",
+      "organization": "Bangladesh Competition Commission(CCB)",
+      "url": "https://ccb.teletalk.com.bd/",
+      "publishedAt": "2026-11-22",
+      "deadline": "2026-12-21",
+      "vacancies": 13,
+      "positions": 4,
+      "jobTitles": [
+        "Assistant Director (Research)",
+        "Assistant Director",
+        "Office Assistant Cum-Computer Typist",
+        "Personal Assistant"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Department of Public Health Engineering (DPHE)",
+      "organization": "Department of Public Health Engineering (DPHE)",
+      "url": "https://dphe.teletalk.com.bd/",
+      "publishedAt": "2026-12-13",
+      "deadline": "2027-01-12",
+      "vacancies": 21,
+      "positions": 1,
+      "jobTitles": [
+        "Upper Division Assistant"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Bangladesh Army ,Controller of Civilian Personnel(BACCP)",
+      "organization": "Bangladesh Army ,Controller of Civilian Personnel(BACCP)",
+      "url": "https://baccp.teletalk.com.bd/baccp202610/",
+      "publishedAt": "2026-12-09",
+      "deadline": "2027-01-08",
+      "vacancies": 136,
+      "positions": 1,
+      "jobTitles": [
+        "Religion Counselling Officer"
+      ],
+      "category": "job"
+    },
     {
       "title": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG)",
       "organization": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG)",
@@ -474,24 +673,6 @@
       "category": "job"
     },
     {
-      "title": "Tax Zone- Bogra (TAXBOG)",
-      "organization": "Tax Zone- Bogra (TAXBOG)",
-      "url": "https://taxbog.teletalk.com.bd/",
-      "publishedAt": "2026-11-26",
-      "deadline": "2026-12-10",
-      "vacancies": 41,
-      "positions": 6,
-      "jobTitles": [
-        "Office Support Staff",
-        "Driver",
-        "Office Assistant Cum- Computer Typist",
-        "Steno- Typist Cum Computer Operator",
-        "Upper Division Assistant",
-        "Head Assistant"
-      ],
-      "category": "job"
-    },
-    {
       "title": "Bangladesh Inland Water Transport Corporation BIWTC",
       "organization": "Bangladesh Inland Water Transport Corporation BIWTC",
       "url": "https://biwtc.teletalk.com.bd/",
@@ -538,19 +719,6 @@
         "Security Guard",
         "Office Assistant",
         "Office Assistant-cum-Computer Typist"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Office of the Commandant (Superintendent of Police) In-Service Training Center (ITC), Netrokona(ITCNETROKONA)",
-      "organization": "Office of the Commandant (Superintendent of Police) In-Service Training Center (ITC), Netrokona(ITCNETROKONA)",
-      "url": "https://itcnetrokona.teletalk.com.bd/",
-      "publishedAt": "2026-11-25",
-      "deadline": "2026-12-10",
-      "vacancies": 1,
-      "positions": 1,
-      "jobTitles": [
-        "Data Entry Operator"
       ],
       "category": "job"
     },
@@ -634,38 +802,6 @@
       "category": "job"
     },
     {
-      "title": "Taxes Zone-14, Dhaka(TAX14)",
-      "organization": "Taxes Zone-14, Dhaka(TAX14)",
-      "url": "https://tax14.teletalk.com.bd/",
-      "publishedAt": "2026-11-22",
-      "deadline": "2026-12-13",
-      "vacancies": 49,
-      "positions": 6,
-      "jobTitles": [
-        "Office Assistant-Cum-Computer Typist",
-        "Office Support Staff",
-        "Stenotypist-Cum-Computer Operator",
-        "Upper Division Assistant",
-        "Head Assistant",
-        "Computer Operator"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Competition Commission(CCB)",
-      "organization": "Bangladesh Competition Commission(CCB)",
-      "url": "https://ccb.teletalk.com.bd/",
-      "publishedAt": "2026-11-22",
-      "deadline": "2026-12-21",
-      "vacancies": 10,
-      "positions": 2,
-      "jobTitles": [
-        "Office Assistant Cum-Computer Typist",
-        "Personal Assistant"
-      ],
-      "category": "job"
-    },
-    {
       "title": "Bangladesh Petroleum Corporation(BPC)",
       "organization": "Bangladesh Petroleum Corporation(BPC)",
       "url": "https://bpc.teletalk.com.bd/",
@@ -730,130 +866,6 @@
         "Office Assistant-cum-Computer Typist",
         "Steno Typist-cum-Computer Operator",
         "Stenographer-cum-Computer Operator"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Trading Corporation of Bangladesh (TCB)",
-      "organization": "Trading Corporation of Bangladesh (TCB)",
-      "url": "https://tcb.teletalk.com.bd/tcb_2026/",
-      "publishedAt": "2026-11-17",
-      "deadline": "2026-12-08",
-      "vacancies": 10,
-      "positions": 5,
-      "jobTitles": [
-        "Office Support Staff",
-        "Telex Operator",
-        "Store & Sales Assistant",
-        "Stenotypist-Cum Computer Operator",
-        "Sub-Assistant Engineer"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Department of Agricultural Marketing (DAM)",
-      "organization": "Department of Agricultural Marketing (DAM)",
-      "url": "https://dam.teletalk.com.bd/",
-      "publishedAt": "2026-11-16",
-      "deadline": "2026-12-10",
-      "vacancies": 97,
-      "positions": 8,
-      "jobTitles": [
-        "Office Support Staff",
-        "Cashier",
-        "Office Assistant-Cum-Computer Typist",
-        "Driver (Heavy)",
-        "Accountant",
-        "Computer Operator",
-        "Stenographer-Cum-Computer Operator",
-        "Field & Market Inspector"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Office of the Director General, Bangladesh Post Office (DGBPO)",
-      "organization": "Office of the Director General, Bangladesh Post Office (DGBPO)",
-      "url": "http://dgbpo.teletalk.com.bd/",
-      "publishedAt": "2026-11-10",
-      "deadline": "2026-12-10",
-      "vacancies": 169,
-      "positions": 36,
-      "jobTitles": [
-        "Porter",
-        "Security Guard",
-        "Coolie",
-        "Search Peon",
-        "Sanitation Worker (Sweeper)",
-        "Sanitation Worker (Formerly Cleaner)",
-        "Office Assistant (formerly MLSS)",
-        "Inkman",
-        "Packer",
-        "Armed Guard",
-        "Wireman",
-        "Counter",
-        "Checker",
-        "Assistant Photo Compositor",
-        "Compositor",
-        "Assistant Plate Maker",
-        "Postal Operator",
-        "Assistant Graining Machineman",
-        "Assistant Machineman",
-        "Machinist",
-        "Carpenter",
-        "Driver (Light)",
-        "Junior Proofreader",
-        "Draftsman",
-        "Accounts Assistant",
-        "Machineman (Offset Printing/Laser Printing)",
-        "Monotype Caster Operator",
-        "Mechanic",
-        "Technician",
-        "Upper Division Assistant",
-        "Stenotypist-cum-Computer Operator (Stenotypist)",
-        "Assistant Inspector",
-        "Assistant (Directorate of Posts)",
-        "Upazila Postmaster",
-        "Inspector of Post Offices / Inspector of Railway Mail Service / Inspector of PLI / Instructor, PTC (Inspector of Post Offices) / Instructor, PTC (Inspector of RMS)",
-        "Junior Accountant"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "DC Office Chandpur ( DCCHANDPUR )",
-      "organization": "DC Office Chandpur ( DCCHANDPUR )",
-      "url": "https://dcchandpur.teletalk.com.bd/",
-      "publishedAt": "2026-11-10",
-      "deadline": "2026-12-09",
-      "vacancies": 14,
-      "positions": 4,
-      "jobTitles": [
-        "Cleaner",
-        "Security Guard(Circuit House)",
-        "Security Guard",
-        "Office Support Staff"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Fisheries Research Institute( FRI)",
-      "organization": "Bangladesh Fisheries Research Institute( FRI)",
-      "url": "https://fri.teletalk.com.bd/",
-      "publishedAt": "2026-11-10",
-      "deadline": "2026-12-10",
-      "vacancies": 81,
-      "positions": 11,
-      "jobTitles": [
-        "Office Assistant",
-        "Driver (Light)",
-        "Speed Boat Driver",
-        "Driver (Heavy)",
-        "Cashier",
-        "Accountant",
-        "Computer Operator",
-        "Photographer",
-        "Sub-Assistant Engineer (Civil Engineering)",
-        "Librarian",
-        "Scientific Officer"
       ],
       "category": "job"
     },

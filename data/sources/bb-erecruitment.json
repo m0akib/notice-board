@@ -1,30 +1,14 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-08T09:39:53.478Z",
+  "fetchedAt": "2026-12-14T06:40:16.608Z",
   "notices": [
-    {
-      "title": "Circular regarding Center List and Seat Plan for Preliminary Test of Assistant Director(ICT) of Bangladesh Bank (JOB ID-328)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261208_bb_96_1796717935.pdf",
-      "publishedAt": "2026-12-08",
-      "deadline": "2026-12-11",
-      "category": "exam"
-    },
     {
       "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
       "organization": "Bangladesh Bank",
       "url": "https://erecruitment.bb.org.bd/career/20261203_bb_95_1796294124.pdf",
       "publishedAt": "2026-12-03",
       "deadline": "2027-01-03",
-      "category": "exam"
-    },
-    {
-      "title": "Change in schedule of Preliminary test for the post of Assistant Director(ICT) of Bangladesh Bank. (Job ID- 328)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261202_bb_92_1796196797.pdf",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-11",
       "category": "exam"
     },
     {
@@ -52,20 +36,18 @@
       "category": "job"
     },
     {
-      "title": "Circular regarding Preliminary Test schedule for the post of Assistant Director (ICT) of Bangladesh Bank.",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261126_bb_91_1795697470.pdf",
-      "publishedAt": "2026-11-26",
-      "deadline": "2026-12-11",
+      "title": "Schedule of MCQ Test and Exam Content with Mark Distribution for the Post of Officer (General) (Grade-10) (Job ID: 26102) of 07 Banks & 2 FIs",
+      "url": "https://erecruitment.bb.org.bd/career/20261210_bscs_384_1796880349.pdf",
+      "publishedAt": "2026-12-10",
+      "deadline": "2027-01-31",
       "category": "exam"
     },
     {
-      "title": "Primarily selected candidates (2nd Phase) for the post of Officer (General) in SPCBL (Circular No :45/2024). (Job Id -285)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261109_bb_419_1794210128.pdf",
-      "publishedAt": "2026-11-09",
-      "deadline": "2026-12-09",
-      "category": "result"
+      "title": "Regarding Candidates Adopting Unfair Means in the Written Examination for the Post of Senior Officer (General) (Grade-9) (Job ID: 26101) of 09 Banks and 2 FIs",
+      "url": "https://erecruitment.bb.org.bd/career/20261208_bscs_1_1796728806.pdf",
+      "publishedAt": "2026-12-08",
+      "deadline": "2027-12-07",
+      "category": "exam"
     },
     {
       "title": "Schedule of Viva Voce for the Post of Senior Officer (ANE/ANSE) of 02 Banks.",
@@ -87,20 +69,6 @@
       "publishedAt": "2026-12-03",
       "deadline": "2027-01-03",
       "category": "result"
-    },
-    {
-      "title": "Schedule of Viva Voce for the Post of Assistant Engineer (Civil)/Senior Officer (Civil) of 03 Banks..",
-      "url": "https://erecruitment.bb.org.bd/career/20261201_bscs_376_1796107249.pdf",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-13",
-      "category": "exam"
-    },
-    {
-      "title": "Schedule of Viva Voce for the Post of Sub-Assistant Engineer (Electrical) of Sonali Bank PLC",
-      "url": "https://erecruitment.bb.org.bd/career/20261201_bscs_377_1796107506.pdf",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-13",
-      "category": "exam"
     },
     {
       "title": "List of primarily selected candidates (2nd phase) for the post of Senior Officer (Financial Analyst) (Grade-09, Job ID: 10218) of Janata Bank PLC.",
