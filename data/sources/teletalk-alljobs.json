@@ -210,9 +210,6 @@
       "deadline": "2027-01-08",
       "vacancies": 4,
       "positions": 1,
-      "jobTitles": [
-        "Office Assistant Cum Computer Typist"
-      ],
       "category": "job"
     },
     {
@@ -223,13 +220,6 @@
       "deadline": "2027-01-08",
       "vacancies": 35,
       "positions": 5,
-      "jobTitles": [
-        "Office Support Staff",
-        "Mutation-Cum-Certificate Assistant",
-        "Credit Checking-Cum-Sayrat Assistant",
-        "Office Assistant-Cum-Computer Typist",
-        "Nazir-Cum-Cashier"
-      ],
       "category": "job"
     },
     {
@@ -240,10 +230,6 @@
       "deadline": "2027-01-07",
       "vacancies": 2,
       "positions": 2,
-      "jobTitles": [
-        "Office Assistant-Cum-Computer Typist",
-        "Cashier"
-      ],
       "category": "job"
     },
     {
@@ -254,14 +240,6 @@
       "deadline": "2026-12-31",
       "vacancies": 159,
       "positions": 6,
-      "jobTitles": [
-        "Cashier",
-        "Data Entry/Control Operator",
-        "Stenotypist-Cum-Computer Operator",
-        "Stenographer-Cum-Computer Operator",
-        "Accountant",
-        "Assistant Inspector"
-      ],
       "category": "job"
     },
     {
@@ -272,11 +250,6 @@
       "deadline": "2026-12-31",
       "vacancies": 9,
       "positions": 3,
-      "jobTitles": [
-        "Security Guard",
-        "Office Support Staff",
-        "Office Assistant Cum Computer Typist"
-      ],
       "category": "job"
     },
     {
