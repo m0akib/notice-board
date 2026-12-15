@@ -2,7 +2,7 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, expect, test, vi } from 'vitest';
-import { buildSavedDataset, readSourceData, saveSourceData } from './source-data';
+import { buildSavedDataset, compareNotices, readSourceData, saveSourceData } from './source-data';
 import type { Notice } from './types';
 
 const temporaryDirectories: string[] = [];
@@ -30,6 +30,14 @@ test('saving BB updates only its source file and uses the versioned format', asy
   expect(await readSourceData('bb-erecruitment', options.directory)).toEqual({
     schemaVersion: 1, sourceId: 'bb-erecruitment', fetchedAt: '2026-10-26T10:00:00Z', notices: [notice],
   });
+});
+
+test('compareNotices reports added, removed and updated notices', () => {
+  const gone = { ...notice, title: 'Gone' };
+  const added = { ...notice, title: 'New' };
+  const updated = { ...notice, deadline: '2026-11-05' };
+  expect(compareNotices([notice, gone], [updated, added])).toEqual({ added: [added], removed: [gone], updated: [updated] });
+  expect(compareNotices([notice], [{ ...notice }])).toEqual({ added: [], removed: [], updated: [] });
 });
 
 test('invalid refreshed data leaves the prior source capture unchanged', async () => {

@@ -10,10 +10,10 @@ export const sourceMeta = (id: string) => sources.find((s) => s.id === id);
 
 export const categoryLabels: Record<Category, string> = {
   job: 'Job',
-  'admit-card': 'Admit card',
-  result: 'Result',
   exam: 'Exam',
-  other: 'Other',
+  viva: 'Viva',
+  result: 'Result',
+  other: 'Others',
 };
 
 export const fieldLabels: Record<Field, string> = {

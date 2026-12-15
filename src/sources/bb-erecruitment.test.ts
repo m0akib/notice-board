@@ -17,10 +17,31 @@ test('parses both recorded tables, including dates after unclosed download ancho
     title: 'Download Admit Card for the post of Officer (General) (Job ID-26102) of 07 Banks and 2 FIs',
     publishedAt: '2026-10-26',
     deadline: '2026-10-29',
-    category: 'admit-card',
+    category: 'exam',
     url: 'https://erecruitment.bb.org.bd/career/20261026_bscs_346_1793006823.pdf',
   });
   expect(notices.some((notice) => notice.title.includes('Site Map') || notice.title === '[download]')).toBe(false);
+});
+
+test.each([
+  ['Job Circular', 'Circular for the post of Assistant Director of Bangladesh Bank.', 'job'],
+  ['', 'Assistant Director', 'job'],
+  ['MCQ', 'Schedule of MCQ Test and Exam Content', 'exam'],
+  ['Admit Card', 'Download Admit Card for the post of Officer (Cash)', 'exam'],
+  ['Others', 'Content and marks distribution of preliminary and written test', 'exam'],
+  ['Written Exam', 'Circular regarding Preliminary Test Result and Schedule of Written Exam', 'exam'],
+  ['VIVA', 'List of primarily selected candidates For Viva Voce & Schedule of Viva Voce', 'viva'],
+  ['Written Exam', 'Circular regarding Written Result and Schedule of Viva Voce', 'viva'],
+  ['', 'Schedule of Viva Voce', 'viva'],
+  ['Selected Candidate', 'List of primarily selected candidates for the post of Officer (G)', 'result'],
+  ['Others', 'Regarding Candidates Adopting Unfair Means in the Written Examination', 'other'],
+  ['Offer Letter', 'Circular regarding issuance of offer letter for the post of Assistant Director', 'other'],
+  ['Others', 'Notice for applicants', 'other'],
+])('category for "%s" / "%s" is %s', async (circularFor, title, category) => {
+  const html = `<table><tr><th>Job Id</th><th>Circular For</th><th>Circular Title</th><th>View Details</th><th>Publish Date</th><th>Close Date</th></tr>
+    <tr><td>1</td><td>${circularFor}</td><td>${title}</td><td><a href="a.pdf">Download PDF</a></td><td>14/12/2026</td><td>14/01/2027</td></tr></table>`;
+  const [notice] = await fetchBangladeshBankJobs(async () => new Response(html));
+  expect(notice).toMatchObject({ category, publishedAt: '2026-12-14', deadline: '2027-01-14' });
 });
 
 test('recognizes the HTTP 200 Request Rejected response captured on GitHub', async () => {

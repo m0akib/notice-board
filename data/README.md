@@ -34,7 +34,7 @@ Every source file follows this versioned format:
 `fetchedAt` records the successful local capture time. Notice dates use `YYYY-MM-DD`.
 Notices omit generated `id` and `sourceId` fields; the dataset builder supplies them.
 Optional notice fields are `organization`, `vacancies`, and `positions`.
-Categories are `job`, `admit-card`, `result`, `exam`, and `other`.
+Categories are `job`, `exam`, `viva`, `result`, and `other`.
 Sources that do not publish dates may omit them; BB refreshes require both dates.
 
 ## Refresh before committing
@@ -54,7 +54,7 @@ Individual commands are also available:
 ```sh
 npm run fetch:bb         # update only BB; fetch both official BB/BSCS pages
 npm run fetch:teletalk   # update only Teletalk, when needed
-npm run fetch            # update every source
+npm run data             # update every source, build the data, show changes and problems
 npm run build            # assemble saved data and build, without fetching
 git diff -- data/sources/
 git add data/sources/

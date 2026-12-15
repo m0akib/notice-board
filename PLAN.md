@@ -7,7 +7,7 @@ Static Astro 7 site (Node 24, Tailwind v4) at **board.akibh.dev** listing Bangla
 local refresh → data/sources/*.json (committed) → scripts/build-data.ts (offline) → data/notices.json → Astro → dist/ → Cloudflare
 ```
 - **Source adapter** = one file exporting `{id, name, homepage, fetch()}`; register in `src/sources/index.ts`.
-- **Local refresh:** `npm run fetch:bb` refreshes only BB. `npm run fetch:teletalk` refreshes only Teletalk; `npm run fetch` refreshes both in parallel. Requests have a 20s timeout and 3 retries.
+- **Local refresh:** `npm run fetch:bb` refreshes only BB. `npm run fetch:teletalk` refreshes only Teletalk; `npm run data` refreshes both in parallel, builds the data, and reports changes and failures. Requests have a 20s timeout and 3 retries.
 - **Saved source format:** `data/sources/<source-id>.json` contains `schemaVersion`, `sourceId`, `fetchedAt`, and normalized `notices`. Successful captures replace their files atomically. Failed refreshes exit nonzero and keep the previous file. See [data/README.md](data/README.md).
 - **Offline build:** `npm run build` validates saved sources, generates stable notice IDs, assembles `data/notices.json`, and builds Astro. Missing or invalid saved files fail the build; no recruitment-site or previous-deployment requests are made. Capture times remain unchanged across builds, and the dataset's `generatedAt` is the latest source capture time.
 - **Output:** one page `/` (a single table: Notice · Source · Posted · Deadline · Link → official URL), `404.html`, plus `/notices.json` (also the fallback cache) and `/feed.xml`. Search, source/type filters, hide-closed, sortable headers and live "days left" chips are vanilla TS (state kept in the URL). No framework.

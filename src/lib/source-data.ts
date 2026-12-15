@@ -3,7 +3,7 @@ import { mkdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import type { Dataset, Notice, SavedSourceData } from './types';
 
-const categories = new Set(['job', 'admit-card', 'result', 'exam', 'other']);
+const categories = new Set(['job', 'exam', 'viva', 'result', 'other']);
 const defaultDirectory = 'data/sources';
 type SourceNotice = Omit<Notice, 'id' | 'sourceId'>;
 
@@ -85,6 +85,18 @@ export async function readSourceData(sourceId: string, directory = defaultDirect
   } catch (error) {
     throw new Error(`Cannot use ${file}: ${(error as Error).message}. Refresh locally with npm run fetch before committing.`);
   }
+}
+
+/** What a refresh changed. A notice is the same one when its link and title match. */
+export function compareNotices(before: SourceNotice[], after: SourceNotice[]) {
+  const key = (notice: SourceNotice) => `${notice.url}|${notice.title}`;
+  const old = new Map(before.map((notice) => [key(notice), notice]));
+  const current = new Set(after.map(key));
+  return {
+    added: after.filter((notice) => !old.has(key(notice))),
+    removed: before.filter((notice) => !current.has(key(notice))),
+    updated: after.filter((notice) => old.has(key(notice)) && JSON.stringify(old.get(key(notice))) !== JSON.stringify(notice)),
+  };
 }
 
 /** Assemble only committed local files. This function never makes network requests. */

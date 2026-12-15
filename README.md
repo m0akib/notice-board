@@ -55,7 +55,7 @@ opens the original notice on the official site.
 
 - Columns: Notice · Posted · Deadline · Link
 - Shows the job and post counts when the source lists them
-- Marks admit cards, results and exam notices
+- Marks exam, viva and result notices
 - Rows are rendered at build time, so the list shows without JavaScript
 - On narrow screens each row becomes a card with labelled dates
 
@@ -72,7 +72,7 @@ opens the original notice on the official site.
 **Narrow the list down to the few notices you need.**
 
 - Search matches the title and the organization as you type
-- Filter by source (Teletalk, Bangladesh Bank) and by type (job, admit card, result, exam)
+- Filter by source (Teletalk, Bangladesh Bank) and by type (job, exam, viva, result, others)
 - Click a column header to sort by notice, posted date or deadline
 - **Filters and sort are kept in the URL**, so you can bookmark or share a view
 - No match? One click clears the filters
@@ -149,7 +149,7 @@ Open **[board.akibh.dev](https://board.akibh.dev)**. Nothing to install.
 ## Architecture
 
 ```text
-npm run fetch            (your machine: Teletalk API, Bangladesh Bank pages)
+npm run data             (your machine: Teletalk API, Bangladesh Bank pages)
    ↓
 data/sources/*.json      (committed, one file per source)
    ↓
@@ -178,6 +178,7 @@ Prerequisites: **Node 24** (see `.node-version`) and npm. CI uses Bun 1.3.
 
 ```sh
 npm install
+npm run data       # fetch every source, build the data, report changes and problems
 npm run dev        # assemble data and start the dev server
 npm test           # vitest
 npm run check      # astro check
@@ -201,7 +202,8 @@ git push
 the app. It does not run Git commands.
 
 To refresh a single source, use `npm run fetch:bb` or `npm run fetch:teletalk`.
-`npm run fetch` refreshes both without running the remaining checks.
+`npm run data` refreshes both, builds `data/notices.json` and lists what changed or failed,
+without running the remaining checks.
 Bangladesh Bank refreshes must run on a network that can reach Bangladesh Bank.
 
 ```text

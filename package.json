@@ -7,7 +7,8 @@
     "node": ">=24"
   },
   "scripts": {
-    "fetch": "tsx scripts/fetch.ts",
+    "data": "tsx scripts/fetch.ts",
+    "fetch": "npm run data",
     "fetch:bb": "tsx scripts/fetch.ts --source bb-erecruitment",
     "fetch:teletalk": "tsx scripts/fetch.ts --source teletalk-alljobs",
     "fetch:fixtures": "tsx scripts/fetch.ts --fixtures",

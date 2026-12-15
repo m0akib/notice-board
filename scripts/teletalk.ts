@@ -96,17 +96,24 @@ function groupByOrganization(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId
 export async function fetchTeletalkJobs(get: Get = defaultGet): Promise<Omit<Notice, 'id' | 'sourceId'>[]> {
   const now = Date.now();
   const all: TeletalkJob[] = [];
+  let total: number | undefined;
 
   for (let page = 1; page <= MAX_PAGES; page++) {
     const url = `${API_URL}?searchKeyword=&page=${page}&limit=${PAGE_SIZE}`;
     const json = (await (await get(url)).json()) as {
       govtJobs?: TeletalkJob[];
       privateJobs?: TeletalkJob[];
+      count?: number;
     };
+    total = json.count ?? total;
     const jobs = [...(json.govtJobs ?? []), ...(json.privateJobs ?? [])];
-    console.log(`[teletalk] page ${page}: ${jobs.length} job(s)`);
     if (jobs.length === 0) break; // ← "each page until it returns empty"
     all.push(...jobs);
+  }
+
+  // Never replace a complete capture with a partial one.
+  if (!all.length || (total !== undefined && all.length < total)) {
+    throw new Error(`Teletalk returned ${all.length} of ${total ?? 'an unknown number of'} positions; saved data will not be replaced`);
   }
 
   // Keep only jobs whose application deadline has not expired.

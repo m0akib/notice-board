@@ -1,4 +1,4 @@
-export type Category = 'job' | 'admit-card' | 'result' | 'exam' | 'other';
+export type Category = 'job' | 'exam' | 'viva' | 'result' | 'other';
 
 /** Discipline a notice recruits for, derived from its title and job titles. */
 export type Field = 'cse' | 'eee' | 'civil' | 'mechanical' | 'others';
