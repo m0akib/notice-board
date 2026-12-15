@@ -67,6 +67,20 @@ test('assembles saved sources offline, preserving capture times and stable notic
   expect(first.sources[1]).toMatchObject({ ok: true, stale: false, fetchedAt: '2026-10-25T10:00:00Z' });
 });
 
+test('circulars sharing a link and title stay separate, without changing the first one\'s ID', async () => {
+  const options = await workspace();
+  const build = async (notices: (typeof notice)[]) => {
+    await saveSourceData('teletalk-alljobs', notices, options);
+    return (await buildSavedDataset(['teletalk-alljobs'], options)).notices;
+  };
+  const later = { ...notice, deadline: '2026-11-05' };
+  const [alone] = await build([notice]);
+  const both = await build([later, notice]);
+  expect(new Set(both.map((n) => n.id)).size).toBe(2);
+  expect(both.find((n) => n.deadline === notice.deadline)!.id).toBe(alone.id);
+  expect(compareNotices([notice], [later, notice])).toEqual({ added: [later], removed: [], updated: [] });
+});
+
 test('missing source data fails without overwriting the generated dataset or fetching remotely', async () => {
   const options = await workspace();
   await saveSourceData('bb-erecruitment', [notice], options);
