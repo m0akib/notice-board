@@ -3,7 +3,7 @@ import { mkdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import type { Dataset, Notice, SavedSourceData } from './types';
 
-const categories = new Set(['job', 'admit-card', 'result', 'exam', 'other']);
+const categories = new Set(['job', 'exam', 'viva', 'result', 'other']);
 const defaultDirectory = 'data/sources';
 type SourceNotice = Omit<Notice, 'id' | 'sourceId'>;
 
@@ -87,6 +87,33 @@ export async function readSourceData(sourceId: string, directory = defaultDirect
   }
 }
 
+/**
+ * Link + title identify a notice. Circulars sharing both are told apart by
+ * deadline; the earliest keeps the plain key so existing IDs don't change.
+ */
+function noticeKeys(notices: SourceNotice[]): string[] {
+  const earliest = new Map<string, string>();
+  for (const { url, title, deadline = '' } of notices) {
+    const known = earliest.get(url + title);
+    if (known === undefined || deadline < known) earliest.set(url + title, deadline);
+  }
+  return notices.map(({ url, title, deadline = '' }) =>
+    url + title + (deadline === earliest.get(url + title) ? '' : deadline));
+}
+
+/** What a refresh changed. */
+export function compareNotices(before: SourceNotice[], after: SourceNotice[]) {
+  const beforeKeys = noticeKeys(before);
+  const afterKeys = noticeKeys(after);
+  const old = new Map(before.map((notice, i) => [beforeKeys[i], notice]));
+  const current = new Set(afterKeys);
+  return {
+    added: after.filter((_, i) => !old.has(afterKeys[i])),
+    removed: before.filter((_, i) => !current.has(beforeKeys[i])),
+    updated: after.filter((notice, i) => old.has(afterKeys[i]) && JSON.stringify(old.get(afterKeys[i])) !== JSON.stringify(notice)),
+  };
+}
+
 /** Assemble only committed local files. This function never makes network requests. */
 export async function buildSavedDataset(
   sourceIds: string[],
@@ -99,11 +126,14 @@ export async function buildSavedDataset(
     sources: saved.map((data) => ({
       id: data.sourceId, ok: true, stale: false, count: data.notices.length, fetchedAt: data.fetchedAt,
     })),
-    notices: saved.flatMap((data) => data.notices.map((notice) => ({
-      ...notice,
-      sourceId: data.sourceId,
-      id: `${data.sourceId}:${createHash('sha1').update(notice.url + notice.title).digest('hex').slice(0, 12)}`,
-    }))),
+    notices: saved.flatMap((data) => {
+      const keys = noticeKeys(data.notices);
+      return data.notices.map((notice, i) => ({
+        ...notice,
+        sourceId: data.sourceId,
+        id: `${data.sourceId}:${createHash('sha1').update(keys[i]).digest('hex').slice(0, 12)}`,
+      }));
+    }),
   };
   dataset.notices.sort((a, b) =>
     (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '') || a.id.localeCompare(b.id),

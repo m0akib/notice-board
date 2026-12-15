@@ -62,14 +62,19 @@ function findDate(text: string): string | undefined {
   return undefined;
 }
 
+/** Recruitment stage the notice is about. Order matters: titles often mention several stages. */
 function categoryFor(title: string, circularFor = ''): Category {
+  if (/job\s*circular/i.test(circularFor)) return 'job';
   const value = `${circularFor} ${title}`.toLowerCase();
-  if (/admit[ -]?card|প্রবেশপত্র/.test(value)) return 'admit-card';
-  if (/result|selected candidate|merit list|ফলাফল|নির্বাচিত প্রার্থী/.test(value)) return 'result';
-  if (/exam|test|viva|interview|seat plan|পরীক্ষা|মৌখিক/.test(value)) return 'exam';
-  // Titles on the official pages often contain only the position name (for
-  // example, "Assistant Director"). Treat unmatched entries as job notices.
-  return 'job';
+  if (/unfair means|offer letter/.test(value)) return 'other';
+  // Includes written results published together with the viva schedule.
+  if (/viva|interview|মৌখিক/.test(value)) return 'viva';
+  // BB publishes "primarily selected" lists after the viva: they are the final result.
+  if (/selected candidate|merit list|final result|নির্বাচিত প্রার্থী/.test(value)) return 'result';
+  if (/exam|\btest\b|mcq|written|admit[ -]?card|seat[ -]?plan|পরীক্ষা|প্রবেশপত্র/.test(value)) return 'exam';
+  if (/result|ফলাফল/.test(value)) return 'result';
+  // Unlabelled titles often contain only the position name ("Assistant Director").
+  return circularFor ? 'other' : 'job';
 }
 
 function cleanTitle(value: string): string {

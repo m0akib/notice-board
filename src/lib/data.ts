@@ -10,10 +10,10 @@ export const sourceMeta = (id: string) => sources.find((s) => s.id === id);
 
 export const categoryLabels: Record<Category, string> = {
   job: 'Job',
-  'admit-card': 'Admit card',
-  result: 'Result',
   exam: 'Exam',
-  other: 'Other',
+  viva: 'Viva',
+  result: 'Result',
+  other: 'Others',
 };
 
 export const fieldLabels: Record<Field, string> = {
@@ -41,10 +41,10 @@ export function noticeFields(n: Pick<Notice, 'title' | 'jobTitles'>): Field[] {
   return [...new Set(titles.map(titleField))];
 }
 
-/** Days until deadline (negative = closed); undefined when no deadline. Deadline is end-of-day. */
+/** Days until deadline (negative = closed); undefined when no deadline. Deadline is end-of-day in Bangladesh. */
 export function daysLeft(deadline?: string, today = new Date()): number | undefined {
   if (!deadline) return undefined;
-  const end = Date.parse(deadline) + 86_400_000;
+  const end = Date.parse(`${deadline}T00:00:00+06:00`) + 86_400_000;
   return Math.ceil((end - today.getTime()) / 86_400_000) - 1;
 }
 

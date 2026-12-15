@@ -58,16 +58,16 @@ async function defaultGet(url: string, init?: RequestInit): Promise<Response> {
 /**
  * One circular (notice) from an organisation lists many positions, but the API
  * returns one entry per position. Group them back into one notice per
- * organisation: title = provider name, positions = x jobs, vacancies = y posts,
- * dates = earliest of each (soonest deadline drives the "time left" chip).
+ * organisation and deadline day (an organisation can have several circulars
+ * open): title = provider name, positions = x jobs, vacancies = y posts.
  */
-function groupByOrganization(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId'>[] {
-  const byOrg = new Map<string, TeletalkJob[]>();
+function groupByCircular(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId'>[] {
+  const circulars = new Map<string, TeletalkJob[]>();
   for (const j of jobs) {
-    const key = String(j.organization_id ?? j.org_name ?? 'unknown');
-    const list = byOrg.get(key) ?? [];
+    const key = `${j.organization_id ?? j.org_name ?? 'unknown'}|${j.deadline_date?.slice(0, 10)}`;
+    const list = circulars.get(key) ?? [];
     list.push(j);
-    byOrg.set(key, list);
+    circulars.set(key, list);
   }
   const earliest = (list: TeletalkJob[], k: 'published_date' | 'deadline_date') =>
     list.map((j) => j[k]).filter(Boolean).sort()[0]?.slice(0, 10);
@@ -75,10 +75,12 @@ function groupByOrganization(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId
   const published = (list: TeletalkJob[]) =>
     earliest(list.filter((j) => !j.created_at || (j.published_date ?? '') >= j.created_at.slice(0, 10)), 'published_date') ??
     earliest(list, 'published_date');
-  return [...byOrg.values()].map((list) => ({
+  return [...circulars.values()].map((list) => ({
     title: list[0].org_name ?? 'Unknown organisation',
     organization: list[0].org_name,
-    url: list[0].application_site_url ?? 'https://alljobs.teletalk.com.bd/jobs/government',
+    // Upstream sometimes has a memo number here; one bad link would fail the whole refresh.
+    url: list.map((j) => j.application_site_url ?? '').find((url) => /^https?:/i.test(url) && URL.canParse(url))
+      ?? 'https://alljobs.teletalk.com.bd/jobs/government',
     publishedAt: published(list),
     deadline: earliest(list, 'deadline_date'),
     vacancies: list.reduce((n, j) => n + (Number(j.vacancy) || 0), 0) || undefined,
@@ -90,29 +92,36 @@ function groupByOrganization(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId
 
 /**
  * Fetch every page until one returns empty, drop expired jobs, return one
- * notice per organisation. `get` is injectable so src/sources can hand in the
+ * notice per circular. `get` is injectable so src/sources can hand in the
  * shared retrying fetch context.
  */
 export async function fetchTeletalkJobs(get: Get = defaultGet): Promise<Omit<Notice, 'id' | 'sourceId'>[]> {
   const now = Date.now();
   const all: TeletalkJob[] = [];
+  let total: number | undefined;
 
   for (let page = 1; page <= MAX_PAGES; page++) {
     const url = `${API_URL}?searchKeyword=&page=${page}&limit=${PAGE_SIZE}`;
     const json = (await (await get(url)).json()) as {
       govtJobs?: TeletalkJob[];
       privateJobs?: TeletalkJob[];
+      count?: number;
     };
+    total = json.count ?? total;
     const jobs = [...(json.govtJobs ?? []), ...(json.privateJobs ?? [])];
-    console.log(`[teletalk] page ${page}: ${jobs.length} job(s)`);
     if (jobs.length === 0) break; // ← "each page until it returns empty"
     all.push(...jobs);
+  }
+
+  // Never replace a complete capture with a partial one.
+  if (!all.length || (total !== undefined && all.length < total)) {
+    throw new Error(`Teletalk returned ${all.length} of ${total ?? 'an unknown number of'} positions; saved data will not be replaced`);
   }
 
   // Keep only jobs whose application deadline has not expired.
   // (NaN from a missing/bad date fails the >= check, so those are dropped too.)
   const live = all.filter((j) => Date.parse(j.deadline_date ?? '') >= now);
-  const notices = groupByOrganization(live);
+  const notices = groupByCircular(live);
   console.log(
     `[teletalk] ${all.length} positions fetched, ${all.length - live.length} expired dropped, ` +
       `${live.length} live positions → ${notices.length} notices`,

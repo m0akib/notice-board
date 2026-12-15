@@ -6,6 +6,9 @@ test('daysLeft', () => {
   expect(daysLeft('2026-10-30', today)).toBe(7);
   expect(daysLeft('2026-10-20', today)).toBeLessThan(0);
   expect(daysLeft(undefined, today)).toBeUndefined();
+  // closes at midnight in Bangladesh (18:00 UTC)
+  expect(daysLeft('2026-12-14', new Date('2026-12-14T17:59:00Z'))).toBe(0);
+  expect(daysLeft('2026-12-14', new Date('2026-12-14T18:00:00Z'))).toBe(-1);
 });
 
 test('titleField', () => {

@@ -13,7 +13,7 @@ import { categoryLabels, dataset, fieldLabels, formatDate, noticeFields, sourceM
 import type { Field } from '../lib/types';
 
 const notices = dataset.notices;
-const categories = [...new Set(notices.map((n) => n.category))];
+const categories = (Object.keys(categoryLabels) as (keyof typeof categoryLabels)[]).filter((c) => notices.some((n) => n.category === c));
 const fieldsOf = new Map(notices.map((n) => [n.id, noticeFields(n)]));
 // [value, label, count] for each field that has notices, in fieldLabels order
 const fields = (Object.keys(fieldLabels) as Field[])
@@ -142,12 +142,12 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
   const rows = [...body.rows];
   const heads = [...document.querySelectorAll<HTMLTableCellElement>('th[aria-sort]')];
 
-  // live deadline chips (end of the deadline day counts as open)
+  // live deadline chips (open until the deadline day ends in Bangladesh)
   for (const tr of rows) {
     const dl = tr.dataset.deadline;
     const chip = tr.querySelector<HTMLElement>('[data-chip]');
     if (!dl || !chip) continue;
-    const d = Math.ceil((Date.parse(dl) + 86_400_000 - Date.now()) / 86_400_000) - 1;
+    const d = Math.ceil((Date.parse(`${dl}T00:00:00+06:00`) + 86_400_000 - Date.now()) / 86_400_000) - 1;
     tr.dataset.closed = String(d < 0);
     chip.textContent = d < 0 ? 'closed' : d === 0 ? 'today' : `${d}d left`;
     chip.dataset.tone = d < 0 ? 'closed' : d === 0 ? 'urgent' : d <= 3 ? 'soon' : 'open';

@@ -2,7 +2,7 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, expect, test, vi } from 'vitest';
-import { buildSavedDataset, readSourceData, saveSourceData } from './source-data';
+import { buildSavedDataset, compareNotices, readSourceData, saveSourceData } from './source-data';
 import type { Notice } from './types';
 
 const temporaryDirectories: string[] = [];
@@ -32,6 +32,14 @@ test('saving BB updates only its source file and uses the versioned format', asy
   });
 });
 
+test('compareNotices reports added, removed and updated notices', () => {
+  const gone = { ...notice, title: 'Gone' };
+  const added = { ...notice, title: 'New' };
+  const updated = { ...notice, deadline: '2026-11-05' };
+  expect(compareNotices([notice, gone], [updated, added])).toEqual({ added: [added], removed: [gone], updated: [updated] });
+  expect(compareNotices([notice], [{ ...notice }])).toEqual({ added: [], removed: [], updated: [] });
+});
+
 test('invalid refreshed data leaves the prior source capture unchanged', async () => {
   const options = await workspace();
   await saveSourceData('bb-erecruitment', [notice], options);
@@ -57,6 +65,20 @@ test('assembles saved sources offline, preserving capture times and stable notic
   expect(first.notices).toHaveLength(2);
   expect(first.notices.every((n) => n.id.startsWith(`${n.sourceId}:`))).toBe(true);
   expect(first.sources[1]).toMatchObject({ ok: true, stale: false, fetchedAt: '2026-10-25T10:00:00Z' });
+});
+
+test('circulars sharing a link and title stay separate, without changing the first one\'s ID', async () => {
+  const options = await workspace();
+  const build = async (notices: (typeof notice)[]) => {
+    await saveSourceData('teletalk-alljobs', notices, options);
+    return (await buildSavedDataset(['teletalk-alljobs'], options)).notices;
+  };
+  const later = { ...notice, deadline: '2026-11-05' };
+  const [alone] = await build([notice]);
+  const both = await build([later, notice]);
+  expect(new Set(both.map((n) => n.id)).size).toBe(2);
+  expect(both.find((n) => n.deadline === notice.deadline)!.id).toBe(alone.id);
+  expect(compareNotices([notice], [later, notice])).toEqual({ added: [later], removed: [], updated: [] });
 });
 
 test('missing source data fails without overwriting the generated dataset or fetching remotely', async () => {
