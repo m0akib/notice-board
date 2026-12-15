@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-14T15:49:45.730Z",
+  "fetchedAt": "2026-12-15T09:04:38.936Z",
   "notices": [
     {
       "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
@@ -12,20 +12,12 @@
       "category": "exam"
     },
     {
-      "title": "Circular regarding Written Result and Schedule of Viva Voce for the post of Assistant Director (Eng. Civil) of Bangladesh Bank (Job ID:268)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261202_bb_93_1796208392.pdf",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-14",
-      "category": "result"
-    },
-    {
       "title": "Circular regarding issuance of offer letter for the post of Assistant Director (Eng-Mechanical) in Bangladesh Bank. (Job Id- 270)",
       "organization": "Bangladesh Bank",
       "url": "https://erecruitment.bb.org.bd/career/20261202_bb_94_1796213332.pdf",
       "publishedAt": "2026-12-02",
       "deadline": "2026-12-24",
-      "category": "job"
+      "category": "other"
     },
     {
       "title": "Circular for the post of Assistant Director of Bangladesh Bank.",
@@ -36,11 +28,18 @@
       "category": "job"
     },
     {
+      "title": "Schedule of the MCQ test and Exam Center list for the Post of Officer (General) (Job ID: 26102) (Grade-10) of 07 Banks & 2 FIs.",
+      "url": "https://erecruitment.bb.org.bd/career/20261215_bscs_387_1797321972.pdf",
+      "publishedAt": "2026-12-15",
+      "deadline": "2026-12-19",
+      "category": "exam"
+    },
+    {
       "title": "List of primarily selected candidates For Viva Voce & Schedule of Viva Voce for the post of Senior Officer (Assistant Programmer)-(Job ID: 25106) of 05 Banks and 02 financial Institution.",
       "url": "https://erecruitment.bb.org.bd/career/20261214_bscs_386_1797246599.pdf",
       "publishedAt": "2026-12-14",
       "deadline": "2027-01-14",
-      "category": "result"
+      "category": "viva"
     },
     {
       "title": "Schedule of MCQ Test and Exam Content with Mark Distribution for the Post of Officer (General) (Grade-10) (Job ID: 26102) of 07 Banks & 2 FIs",
@@ -54,14 +53,14 @@
       "url": "https://erecruitment.bb.org.bd/career/20261208_bscs_1_1796728806.pdf",
       "publishedAt": "2026-12-08",
       "deadline": "2027-12-07",
-      "category": "exam"
+      "category": "other"
     },
     {
       "title": "Schedule of Viva Voce for the Post of Senior Officer (ANE/ANSE) of 02 Banks.",
       "url": "https://erecruitment.bb.org.bd/career/20261206_bscs_381_1796544469.pdf",
       "publishedAt": "2026-12-06",
       "deadline": "2026-12-15",
-      "category": "exam"
+      "category": "viva"
     },
     {
       "title": "List of primarily selected candidates for the post of Officer (G) (Grade-10, Job ID: 25102) of combined 11Bank/FI.",

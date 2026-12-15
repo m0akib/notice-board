@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-14T15:49:53.295Z",
+  "fetchedAt": "2026-12-15T09:04:40.692Z",
   "notices": [
+    {
+      "title": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
+      "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
+      "url": "https://spmanikganj.teletalk.com.bd/",
+      "publishedAt": "2026-12-17",
+      "deadline": "2027-01-16",
+      "vacancies": 2,
+      "positions": 2,
+      "jobTitles": [
+        "Office Support Staff",
+        "Steno Typist-cum-Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Sadharan Bima Corporation(SBC)",
+      "organization": "Sadharan Bima Corporation(SBC)",
+      "url": "https://sbc.teletalk.com.bd/",
+      "publishedAt": "2026-12-15",
+      "deadline": "2027-01-05",
+      "vacancies": 199,
+      "positions": 3,
+      "jobTitles": [
+        "M.L.S.S. (Office Support Staff)",
+        "Driver",
+        "Office Assistant Cum-Computer Typist"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Bangladesh Rice Research Institute (BRRI)",
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "url": "http://brri.teletalk.com.bd/",
+      "publishedAt": "2026-12-15",
+      "deadline": "2027-01-11",
+      "vacancies": 54,
+      "positions": 21,
+      "jobTitles": [
+        "Cleaner (Sweeper)",
+        "Security Guard",
+        "Office Sohayok (MLSS)",
+        "Serviceman",
+        "Workshop Attendant",
+        "Laboratory Attendant",
+        "Electrician (Temporary)",
+        "Tractor Driver",
+        "Office Assistant cum Computer Typist (LDA cum Typist)",
+        "Scientific Assistant",
+        "Senior Scientific Assistant",
+        "Photographer",
+        "Steno Typist cum Computer Operator (Steno Typist)",
+        "Assistant Librarian",
+        "Store Officer (Temporary)",
+        "Assistant Accounts Officer",
+        "SA (Fieldman)",
+        "SA (Fieldman) (Temporary)",
+        "Audit Officer",
+        "Scientific Officer (SO) IWM",
+        "Scientific Officer (SO(ARD/RFS/P.Pathology/Soil Science/Entomology/Agronomy)"
+      ],
+      "category": "job"
+    },
     {
       "title": "Local Government Engineering Department (LGED)",
       "organization": "Local Government Engineering Department (LGED)",
@@ -300,15 +362,13 @@
       "title": "Bangladesh Competition Commission(CCB)",
       "organization": "Bangladesh Competition Commission(CCB)",
       "url": "https://ccb.teletalk.com.bd/",
-      "publishedAt": "2026-11-22",
-      "deadline": "2026-12-21",
-      "vacancies": 13,
-      "positions": 4,
+      "publishedAt": "2026-12-14",
+      "deadline": "2027-01-05",
+      "vacancies": 3,
+      "positions": 2,
       "jobTitles": [
         "Assistant Director (Research)",
-        "Assistant Director",
-        "Office Assistant Cum-Computer Typist",
-        "Personal Assistant"
+        "Assistant Director"
       ],
       "category": "job"
     },
@@ -481,18 +541,13 @@
       "title": "DC Office Jashore(DCJASHORE)",
       "organization": "DC Office Jashore(DCJASHORE)",
       "url": "https://dcjashore.teletalk.com.bd/",
-      "publishedAt": "2026-11-17",
-      "deadline": "2026-12-17",
-      "vacancies": 66,
-      "positions": 7,
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-31",
+      "vacancies": 43,
+      "positions": 2,
       "jobTitles": [
         "Security Guard",
-        "Office Support Staff",
-        "Mutation-cum-Certificate Assistant",
-        "Credit Checking-cum-Sairat Assistant",
-        "Certificate Assistant",
-        "Office Assistant-cum-Computer Typist",
-        "Nazir-cum-Cashier"
+        "Office Support Staff"
       ],
       "category": "job"
     },
@@ -919,6 +974,20 @@
       "category": "job"
     },
     {
+      "title": "Bangladesh Competition Commission(CCB)",
+      "organization": "Bangladesh Competition Commission(CCB)",
+      "url": "https://ccb.teletalk.com.bd/",
+      "publishedAt": "2026-11-22",
+      "deadline": "2026-12-21",
+      "vacancies": 10,
+      "positions": 2,
+      "jobTitles": [
+        "Office Assistant Cum-Computer Typist",
+        "Personal Assistant"
+      ],
+      "category": "job"
+    },
+    {
       "title": "Bangladesh Petroleum Corporation(BPC)",
       "organization": "Bangladesh Petroleum Corporation(BPC)",
       "url": "https://bpc.teletalk.com.bd/",
@@ -954,6 +1023,23 @@
       "positions": 1,
       "jobTitles": [
         "Secretary"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "DC Office Jashore(DCJASHORE)",
+      "organization": "DC Office Jashore(DCJASHORE)",
+      "url": "https://dcjashore.teletalk.com.bd/",
+      "publishedAt": "2026-11-17",
+      "deadline": "2026-12-17",
+      "vacancies": 23,
+      "positions": 5,
+      "jobTitles": [
+        "Mutation-cum-Certificate Assistant",
+        "Credit Checking-cum-Sairat Assistant",
+        "Certificate Assistant",
+        "Office Assistant-cum-Computer Typist",
+        "Nazir-cum-Cashier"
       ],
       "category": "job"
     },
