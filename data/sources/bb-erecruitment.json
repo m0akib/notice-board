@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-15T09:04:38.936Z",
+  "fetchedAt": "2026-12-19T04:52:38.022Z",
   "notices": [
+    {
+      "title": "Circular for the post of Assistant Director (Research) of Bangladesh Bank",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261215_bb_97_1797329884.pdf",
+      "publishedAt": "2026-12-15",
+      "deadline": "2027-01-20",
+      "category": "job"
+    },
+    {
+      "title": "Primarily selected candidates for the post of Assistant Director of Bangladesh Bank. (Job ID- 302)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261215_bb_98_1797342312.pdf",
+      "publishedAt": "2026-12-15",
+      "deadline": "2027-01-14",
+      "category": "result"
+    },
     {
       "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
       "organization": "Bangladesh Bank",
@@ -26,6 +42,20 @@
       "publishedAt": "2026-11-26",
       "deadline": "2026-12-30",
       "category": "job"
+    },
+    {
+      "title": "List of primarily selected candidates For Viva Voce & Schedule of Viva Voce for the post of Senior Officer (Audit) (Grade- 09) (Job ID: 25118) of Agrani Bank PLC.",
+      "url": "https://erecruitment.bb.org.bd/career/20261217_bscs_388_1797501383.pdf",
+      "publishedAt": "2026-12-17",
+      "deadline": "2026-12-31",
+      "category": "viva"
+    },
+    {
+      "title": "List of primarily selected candidates (2nd phase) for the post of Officer (Cash) (Grade-10) (Job ID: 10222) of 6 Banks.",
+      "url": "https://erecruitment.bb.org.bd/career/20261217_bscs_390_1797501947.pdf",
+      "publishedAt": "2026-12-17",
+      "deadline": "2027-01-17",
+      "category": "result"
     },
     {
       "title": "Schedule of the MCQ test and Exam Center list for the Post of Officer (General) (Job ID: 26102) (Grade-10) of 07 Banks & 2 FIs.",
@@ -54,13 +84,6 @@
       "publishedAt": "2026-12-08",
       "deadline": "2027-12-07",
       "category": "other"
-    },
-    {
-      "title": "Schedule of Viva Voce for the Post of Senior Officer (ANE/ANSE) of 02 Banks.",
-      "url": "https://erecruitment.bb.org.bd/career/20261206_bscs_381_1796544469.pdf",
-      "publishedAt": "2026-12-06",
-      "deadline": "2026-12-15",
-      "category": "viva"
     },
     {
       "title": "List of primarily selected candidates for the post of Officer (G) (Grade-10, Job ID: 25102) of combined 11Bank/FI.",
@@ -95,20 +118,6 @@
       "url": "https://erecruitment.bb.org.bd/career/20261119_bscs_364_1795071944.pdf",
       "publishedAt": "2026-11-19",
       "deadline": "2026-12-31",
-      "category": "result"
-    },
-    {
-      "title": "List of primarily selected candidate for the post of Principal Officer (Doctor) (Grade-6) (Job ID: 25121) of Janata Bank PLC.",
-      "url": "https://erecruitment.bb.org.bd/career/20261115_bscs_1_1794725947.pdf",
-      "publishedAt": "2026-11-15",
-      "deadline": "2026-12-15",
-      "category": "result"
-    },
-    {
-      "title": "List of primarily selected candidates for 03 different ICT Related Posts (Job ID-25122, 25124 & 25125) of BASIC Bank PLC",
-      "url": "https://erecruitment.bb.org.bd/career/20261115_bscs_362_1794727108.pdf",
-      "publishedAt": "2026-11-15",
-      "deadline": "2026-12-17",
       "category": "result"
     }
   ]
