@@ -1,8 +1,200 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-15T09:04:40.692Z",
+  "fetchedAt": "2026-12-21T15:33:13.678Z",
   "notices": [
+    {
+      "title": "Bangladesh Inland Water Transport Authority BIWTA",
+      "organization": "Bangladesh Inland Water Transport Authority BIWTA",
+      "url": "https://biwta.teletalk.com.bd/",
+      "publishedAt": "2026-12-22",
+      "deadline": "2027-01-20",
+      "vacancies": 138,
+      "positions": 17,
+      "jobTitles": [
+        "Demonstrator (Workshop)",
+        "Instructor (Dredger)",
+        "Instructor (Engine)",
+        "Senior Instructor (Engine)",
+        "Gardener",
+        "Topas",
+        "Bhandari",
+        "Markman",
+        "Laskar",
+        "Greaser",
+        "Driver",
+        "Master Pilot",
+        "Assistant Co-Ordination Officer/Equivalent (General pool)",
+        "Medical Officer",
+        "Assistant Naval Architect/Project Officer",
+        "Assistant Director (Marine Safety)",
+        "Assistant Director/Equivalent (General pool)"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Directorate of July Mass Uprising(DJMU)",
+      "organization": "Directorate of July Mass Uprising(DJMU)",
+      "url": "https://djmu.teletalk.com.bd/",
+      "publishedAt": "2026-12-20",
+      "deadline": "2027-01-20",
+      "vacancies": 14,
+      "positions": 6,
+      "jobTitles": [
+        "Office Support Staff",
+        "Driver",
+        "Office Assistant-cum-Computer Typist",
+        "Upper Division Assistant",
+        "Computer Operator",
+        "Assistant Accounts Officer"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Customs Intelligence & Investigation Directorate(CIID)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "url": "https://ciid.teletalk.com.bd/",
+      "publishedAt": "2026-12-21",
+      "deadline": "2027-01-19",
+      "vacancies": 108,
+      "positions": 9,
+      "jobTitles": [
+        "Office Support Staff",
+        "Sepoy",
+        "Driver",
+        "Office Assistant-Cum-Computer Typist",
+        "Stenotypist-Cum-Computer Operator",
+        "Cashier",
+        "Upper Division Assistant",
+        "Stenographer-Cum-Computer Operator",
+        "Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Magura District (DCMAGURA)",
+      "organization": "Magura District (DCMAGURA)",
+      "url": "https://dcmagura.teletalk.com.bd/",
+      "publishedAt": "2026-12-20",
+      "deadline": "2027-01-19",
+      "vacancies": 6,
+      "positions": 1,
+      "jobTitles": [
+        "Office Shohayok"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Anti-Corruption Commission(ACC)",
+      "organization": "Anti-Corruption Commission(ACC)",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "publishedAt": "2026-12-21",
+      "deadline": "2027-01-14",
+      "vacancies": 40,
+      "positions": 2,
+      "jobTitles": [
+        "Office Support Staff",
+        "Constable"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Ministry of Religious Affairs (MORA)",
+      "organization": "Ministry of Religious Affairs (MORA)",
+      "url": "https://mora.teletalk.com.bd/",
+      "publishedAt": "2026-12-20",
+      "deadline": "2027-01-10",
+      "vacancies": 10,
+      "positions": 2,
+      "jobTitles": [
+        "Office Assistant",
+        "Office Assistant-cum-Computer Typist"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Civil Surgeon Office, Jashore(CSJASHORE)",
+      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
+      "url": "http://csjashore.teletalk.com.bd/",
+      "publishedAt": "2026-12-17",
+      "deadline": "2026-12-31",
+      "vacancies": 199,
+      "positions": 9,
+      "jobTitles": [
+        "Driver",
+        "Health Assistant",
+        "Store Keeper",
+        "Office Assistant-cum-Computer Typist",
+        "Cold Chain Technician",
+        "Entomology Technician",
+        "Statistician",
+        "Steno-Typist cum Computer Operator",
+        "Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Geological Survey of Bangladesh (GSB)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "url": "https://gsb.teletalk.com.bd/",
+      "publishedAt": "2026-12-17",
+      "deadline": "2027-01-06",
+      "vacancies": 35,
+      "positions": 21,
+      "jobTitles": [
+        "Cleaner",
+        "Mali",
+        "Khalasi",
+        "Security Guard",
+        "Office Support Staff",
+        "Greaser",
+        "Section Cutter",
+        "Ferroprinter",
+        "Store Helper",
+        "Fittermate",
+        "Laboratory Attendant",
+        "Drilling Assistant Grade-2",
+        "Bookbinder",
+        "Auto Electrician",
+        "Welder",
+        "Driver Grade-2",
+        "Office Assistant-cum-Computer Typist",
+        "Geophysical Assistant",
+        "Steno-Typist-cum-Computer Operator",
+        "Laboratory Assistant",
+        "Photogeologic Technician"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Bangladesh Bureau of Statistics(BBS)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "url": "https://bbs.teletalk.com.bd/",
+      "publishedAt": "2026-12-17",
+      "deadline": "2026-12-31",
+      "vacancies": 196,
+      "positions": 17,
+      "jobTitles": [
+        "Office Sohayok",
+        "Chainman",
+        "Machineman-cum-Cleaner",
+        "Driver",
+        "Office Assistant-cum-Computer Typist",
+        "Computer Typist",
+        "Electrician",
+        "Storekeeper",
+        "Technical Operator",
+        "Junior Draftsman",
+        "Steno-Typist Cum-Computer Operator",
+        "Accountant",
+        "Draftsman",
+        "Computer Operator",
+        "Editing and Coding Assistant",
+        "Junior Statistical Assistant",
+        "Statistical Assistant"
+      ],
+      "category": "job"
+    },
     {
       "title": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
       "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
@@ -589,70 +781,6 @@
       "category": "job"
     },
     {
-      "title": "DC Office Chattogram(DCCTG)",
-      "organization": "DC Office Chattogram(DCCTG)",
-      "url": "http://dcctg.teletalk.com.bd/",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-15",
-      "vacancies": 74,
-      "positions": 8,
-      "jobTitles": [
-        "Tracer",
-        "Credit Checking Cum Sairat Assistant",
-        "Certificate Assistant",
-        "Certificate Peshkar",
-        "Mutation Cum Certificate Assistant",
-        "Nazir Cum Cashier",
-        "Draftman",
-        "Office Sohayok"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Rural Development Academy, Bogura(RDA)",
-      "organization": "Rural Development Academy, Bogura(RDA)",
-      "url": "https://rda.teletalk.com.bd/",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-20",
-      "vacancies": 16,
-      "positions": 13,
-      "jobTitles": [
-        "Gate Man",
-        "Classroom Attendant",
-        "Office Assistant",
-        "Watchman-cum-Cook",
-        "Skilled Maintenance Worker",
-        "Security Guard",
-        "Driver",
-        "Telephone Operator",
-        "Assistant Storekeeper",
-        "Documentation Assistant",
-        "Researcher Investigator",
-        "Programmer Assistant",
-        "Artist"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "[Directorate of Inspection (Taxes), Dhaka)(DGI)",
-      "organization": "[Directorate of Inspection (Taxes), Dhaka)(DGI)",
-      "url": "https://dgi.teletalk.com.bd/",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-21",
-      "vacancies": 21,
-      "positions": 7,
-      "jobTitles": [
-        "Office Support Staff",
-        "Driver",
-        "Office Assistant Cum-Computer Typist",
-        "Steno Typist Cum-Computer Operator",
-        "Upper Division Assistant",
-        "Personal Assistant",
-        "Stenographer Cum-Computer Operator"
-      ],
-      "category": "job"
-    },
-    {
       "title": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
       "organization": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
       "url": "https://biam.teletalk.com.bd/biam2026/index.php",
@@ -691,56 +819,6 @@
         "Secondary School: Assistant Teacher (Social Science)",
         "Secondary School  Assistant Teacher Science (Biology)",
         "Principal (Lower Secondary School)"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Office of the Commissioner of Taxes Taxes appeal Zone, Khulna(KATAX)",
-      "organization": "Office of the Commissioner of Taxes Taxes appeal Zone, Khulna(KATAX)",
-      "url": "https://katax.teletalk.com.bd/",
-      "publishedAt": "2026-11-30",
-      "deadline": "2026-12-20",
-      "vacancies": 10,
-      "positions": 5,
-      "jobTitles": [
-        "Office Support Staff",
-        "Office Assistant-cum-Computer Typist",
-        "Driver",
-        "Steno-Typist-cum-Computer Operator",
-        "Upper Division Assistant"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Ministry of Social Welfare (MSW)",
-      "organization": "Ministry of Social Welfare (MSW)",
-      "url": "https://msw.teletalk.com.bd/",
-      "publishedAt": "2026-11-30",
-      "deadline": "2026-12-20",
-      "vacancies": 33,
-      "positions": 7,
-      "jobTitles": [
-        "Office Support Staff",
-        "Data Entry/Control Operator",
-        "Office Assistant-cum-Computer Typist (Reserved for Accounts Section)",
-        "Office Assistant-cum-Computer Typist",
-        "Cashier",
-        "Computer Operator",
-        "Steno-Typist-cum-Computer Operator"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone-9, Dhaka (TAX9)",
-      "organization": "Taxes Zone-9, Dhaka (TAX9)",
-      "url": "https://tax9.teletalk.com.bd/",
-      "publishedAt": "2026-11-30",
-      "deadline": "2026-12-20",
-      "vacancies": 11,
-      "positions": 2,
-      "jobTitles": [
-        "Office Support Staff",
-        "Head Assistant"
       ],
       "category": "job"
     },
@@ -826,24 +904,6 @@
       "category": "job"
     },
     {
-      "title": "Taxes Zone-24, Dhaka(TAX24)",
-      "organization": "Taxes Zone-24, Dhaka(TAX24)",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-21",
-      "vacancies": 59,
-      "positions": 6,
-      "jobTitles": [
-        "Office Support Staff",
-        "Office Assistant Cum-Computer Typist",
-        "Steno-Typist Cum-Computer Operator",
-        "Upper Division Assistant",
-        "Head Assistant",
-        "Personal Assistant"
-      ],
-      "category": "job"
-    },
-    {
       "title": "Civil Surgeon Office, Sylhet (CSSYLHET)",
       "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
       "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
@@ -880,24 +940,6 @@
       "category": "job"
     },
     {
-      "title": "DC Office Sirajganj (DCSIRAJGANJ)",
-      "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
-      "url": "https://dcsirajganj.teletalk.com.bd/",
-      "publishedAt": "2026-11-25",
-      "deadline": "2026-12-15",
-      "vacancies": 43,
-      "positions": 6,
-      "jobTitles": [
-        "Cleaner",
-        "Bearer",
-        "Security Guard",
-        "Office Support Staff",
-        "Accounts Assistant",
-        "Office Assistant-Cum-Computer Typist"
-      ],
-      "category": "job"
-    },
-    {
       "title": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
       "organization": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
       "url": "http://divcombsl.teletalk.com.bd/",
@@ -914,19 +956,6 @@
       "category": "job"
     },
     {
-      "title": "DC Office Rangamati (DCRANGAMATI)",
-      "organization": "DC Office Rangamati (DCRANGAMATI)",
-      "url": "https://dcrangamati.teletalk.com.bd/",
-      "publishedAt": "2026-11-23",
-      "deadline": "2026-12-21",
-      "vacancies": 6,
-      "positions": 1,
-      "jobTitles": [
-        "Office Shohayok"
-      ],
-      "category": "job"
-    },
-    {
       "title": "Bangladesh Export Processing Zones Authority(BEPZA)",
       "organization": "Bangladesh Export Processing Zones Authority(BEPZA)",
       "url": "https://bepza.teletalk.com.bd/",
@@ -938,137 +967,6 @@
         "Office Sohayok",
         "Security Guard",
         "Security Officer"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Dhaka South City Corporation (DSCC)",
-      "organization": "Dhaka South City Corporation (DSCC)",
-      "url": "https://dscc.teletalk.com.bd/dscc_2024_2026/",
-      "publishedAt": "2026-11-24",
-      "deadline": "2026-12-15",
-      "vacancies": 6,
-      "positions": 1,
-      "jobTitles": [
-        "Registration Assistant (Birth-Death Registration)"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone-10,Dhaka (TAX10)",
-      "organization": "Taxes Zone-10,Dhaka (TAX10)",
-      "url": "https://tax10.teletalk.com.bd/",
-      "publishedAt": "2026-11-26",
-      "deadline": "2026-12-21",
-      "vacancies": 54,
-      "positions": 7,
-      "jobTitles": [
-        "Office Support Staff",
-        "Driver",
-        "Office Assistant-Cum-Computer Typist",
-        "Steno Typist-Cum-Computer Operator",
-        "Upper Division Assistant",
-        "Head Assistant",
-        "Personal Assistant"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Competition Commission(CCB)",
-      "organization": "Bangladesh Competition Commission(CCB)",
-      "url": "https://ccb.teletalk.com.bd/",
-      "publishedAt": "2026-11-22",
-      "deadline": "2026-12-21",
-      "vacancies": 10,
-      "positions": 2,
-      "jobTitles": [
-        "Office Assistant Cum-Computer Typist",
-        "Personal Assistant"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Petroleum Corporation(BPC)",
-      "organization": "Bangladesh Petroleum Corporation(BPC)",
-      "url": "https://bpc.teletalk.com.bd/",
-      "publishedAt": "2026-11-19",
-      "deadline": "2026-12-19",
-      "vacancies": 19,
-      "positions": 14,
-      "jobTitles": [
-        "Office Assistant-cum-Computer Typist",
-        "Sub-Assistant Engineer (General Workshop)",
-        "Sub-Assistant Engineer (Planning and Development)",
-        "Junior Officer (Administration)",
-        "Assistant Programmer (IT)",
-        "Assistant Manager (Distribution and Marketing)",
-        "Assistant Manager (Administration)",
-        "Assistant Manager (Accounts)",
-        "Assistant Manager (Finance)",
-        "Assistant Manager (Commercial & Operations)",
-        "Programmer (IT)",
-        "Deputy Manager (Accounts)",
-        "Deputy Manager (Planning and Development)",
-        "Deputy Manager (General Workshop)"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Armed Services Board(BASB)",
-      "organization": "Bangladesh Armed Services Board(BASB)",
-      "url": "https://basb.teletalk.com.bd/",
-      "publishedAt": "2026-11-18",
-      "deadline": "2026-12-17",
-      "vacancies": 4,
-      "positions": 1,
-      "jobTitles": [
-        "Secretary"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "DC Office Jashore(DCJASHORE)",
-      "organization": "DC Office Jashore(DCJASHORE)",
-      "url": "https://dcjashore.teletalk.com.bd/",
-      "publishedAt": "2026-11-17",
-      "deadline": "2026-12-17",
-      "vacancies": 23,
-      "positions": 5,
-      "jobTitles": [
-        "Mutation-cum-Certificate Assistant",
-        "Credit Checking-cum-Sairat Assistant",
-        "Certificate Assistant",
-        "Office Assistant-cum-Computer Typist",
-        "Nazir-cum-Cashier"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Divisional Commissioner's Office, Khulna(DCK)",
-      "organization": "Divisional Commissioner's Office, Khulna(DCK)",
-      "url": "https://divcomkhul.teletalk.com.bd/",
-      "publishedAt": "2026-11-19",
-      "deadline": "2026-12-17",
-      "vacancies": 8,
-      "positions": 2,
-      "jobTitles": [
-        "Gardener",
-        "Office Assistant-cum-Computer Typist"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Office of the Superintendent of Police, Lalmonirhat(SPOLALMONIRHAT)",
-      "organization": "Office of the Superintendent of Police, Lalmonirhat(SPOLALMONIRHAT)",
-      "url": "https://splalmonirhat.teletalk.com.bd/",
-      "publishedAt": "2026-11-18",
-      "deadline": "2026-12-17",
-      "vacancies": 5,
-      "positions": 3,
-      "jobTitles": [
-        "Office Assistant-cum-Computer Typist",
-        "Steno Typist-cum-Computer Operator",
-        "Stenographer-cum-Computer Operator"
       ],
       "category": "job"
     }

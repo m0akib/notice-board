@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-19T04:52:38.022Z",
+  "fetchedAt": "2026-12-21T15:33:12.663Z",
   "notices": [
+    {
+      "title": "Circular regarding the result of Standard Aptitude Test for the post of Data Entry/Control Operator (IT) of Bangladesh Bank (Job ID: 327)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261221_bb_99_1797852319.pdf",
+      "publishedAt": "2026-12-21",
+      "deadline": "2027-01-23",
+      "category": "exam"
+    },
     {
       "title": "Circular for the post of Assistant Director (Research) of Bangladesh Bank",
       "organization": "Bangladesh Bank",
@@ -56,13 +64,6 @@
       "publishedAt": "2026-12-17",
       "deadline": "2027-01-17",
       "category": "result"
-    },
-    {
-      "title": "Schedule of the MCQ test and Exam Center list for the Post of Officer (General) (Job ID: 26102) (Grade-10) of 07 Banks & 2 FIs.",
-      "url": "https://erecruitment.bb.org.bd/career/20261215_bscs_387_1797321972.pdf",
-      "publishedAt": "2026-12-15",
-      "deadline": "2026-12-19",
-      "category": "exam"
     },
     {
       "title": "List of primarily selected candidates For Viva Voce & Schedule of Viva Voce for the post of Senior Officer (Assistant Programmer)-(Job ID: 25106) of 05 Banks and 02 financial Institution.",
