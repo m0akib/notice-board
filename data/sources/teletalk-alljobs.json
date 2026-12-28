@@ -1,8 +1,87 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-21T15:33:13.678Z",
+  "fetchedAt": "2026-12-28T02:07:04.237Z",
   "notices": [
+    {
+      "title": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
+      "organization": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
+      "url": "https://mbcmlp.teletalk.com.bd/",
+      "publishedAt": "2026-12-28",
+      "deadline": "2027-01-27",
+      "vacancies": 53,
+      "positions": 7,
+      "jobTitles": [
+        "Computer Typist-cum-Office Assistant",
+        "Cashier",
+        "Field Supervisor",
+        "Computer Operator",
+        "Master Trainer",
+        "Field Officer",
+        "Assistant Director"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Zila Parishad, Joypurhat(ZPJPH)",
+      "organization": "Zila Parishad, Joypurhat(ZPJPH)",
+      "url": "http://zpjph.teletalk.com.bd/",
+      "publishedAt": "2027-01-04",
+      "deadline": "2027-01-31",
+      "vacancies": 3,
+      "positions": 3,
+      "jobTitles": [
+        "Messenger",
+        "Office Assistant-Cum-Computer Typist",
+        "Accountant"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Office of the Chief Conservator of Forests(CCFFD)",
+      "organization": "Office of the Chief Conservator of Forests(CCFFD)",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-14",
+      "vacancies": 345,
+      "positions": 5,
+      "jobTitles": [
+        "Office Support Staff",
+        "Office Assistant cum Computer Typist",
+        "Surveyor",
+        "Draftsman (Non-Diploma Holder)",
+        "Stenotypist cum-Computer Operator"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Zila Parishad, Naogaon(ZPNGN)",
+      "organization": "Zila Parishad, Naogaon(ZPNGN)",
+      "url": "https://zpngn.teletalk.com.bd/",
+      "publishedAt": "2027-01-04",
+      "deadline": "2027-02-11",
+      "vacancies": 2,
+      "positions": 2,
+      "jobTitles": [
+        "Office Support Staff",
+        "Duplicating Machine Operator cum-Clerk"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "DC Office SYLHET (DCSYLHET)",
+      "organization": "DC Office SYLHET (DCSYLHET)",
+      "url": "https://dcsylhet.teletalk.com.bd/",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-13",
+      "vacancies": 21,
+      "positions": 2,
+      "jobTitles": [
+        "Office Assistant Cum-Computer Operator",
+        "Union Parishad Administrative Officer"
+      ],
+      "category": "job"
+    },
     {
       "title": "Bangladesh Inland Water Transport Authority BIWTA",
       "organization": "Bangladesh Inland Water Transport Authority BIWTA",
@@ -701,35 +780,6 @@
       "category": "job"
     },
     {
-      "title": "Prime Minister's Office(NDR)",
-      "organization": "Prime Minister's Office(NDR)",
-      "url": "https://ndr.teletalk.com.bd/",
-      "publishedAt": "2026-12-03",
-      "deadline": "2026-12-23",
-      "vacancies": 746,
-      "positions": 17,
-      "jobTitles": [
-        "Office Support Staff",
-        "Darkroom Assistant",
-        "Dispatch Rider",
-        "Field Staff",
-        "Driver",
-        "Office Assistant-cum-Computer Typist",
-        "Wireless Operator",
-        "Steno-Typist-cum-Computer Operator",
-        "Photographer",
-        "Computer Technician",
-        "Accountant-cum-Cashier",
-        "Stenographer-cum-Computer Operator",
-        "Computer Operator",
-        "Field Officer",
-        "Assistant Programmer",
-        "Telephone Engineer",
-        "Assistant Director"
-      ],
-      "category": "job"
-    },
-    {
       "title": "DC Office Jashore(DCJASHORE)",
       "organization": "DC Office Jashore(DCJASHORE)",
       "url": "https://dcjashore.teletalk.com.bd/",
@@ -740,85 +790,6 @@
       "jobTitles": [
         "Security Guard",
         "Office Support Staff"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone-23, Dhaka(TAX23)",
-      "organization": "Taxes Zone-23, Dhaka(TAX23)",
-      "url": "https://tax23.teletalk.com.bd/tax23_2026/",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-23",
-      "vacancies": 63,
-      "positions": 7,
-      "jobTitles": [
-        "Office Support Staff",
-        "Office Assistant Cum Computer Typist",
-        "Stenotypist Cum Computer Operator",
-        "Upper Division Assistant",
-        "Head Assistant",
-        "Personal Assistant",
-        "Computer Operator"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone Sylhet(SYLTAX)",
-      "organization": "Taxes Zone Sylhet(SYLTAX)",
-      "url": "http://syltax.teletalk.com.bd/",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-22",
-      "vacancies": 36,
-      "positions": 6,
-      "jobTitles": [
-        "Office Support Staff",
-        "Office Assistant Cum-Computer Typist",
-        "Steno Typist Cum-Computer Operator",
-        "Upper Division Assistant",
-        "Head Assistant",
-        "Computer Operator"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
-      "organization": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
-      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
-      "publishedAt": "2026-12-01",
-      "deadline": "2026-12-24",
-      "vacancies": 66,
-      "positions": 62,
-      "jobTitles": [
-        "Primary School: Assistant Teacher (English)",
-        "Secondary School: Assistant Teacher  Science (Physics)",
-        "Primary School: Assistant Teacher (Arts and Crafts)",
-        "Office Assistant-cum-Computer Operator",
-        "Primary School: Assistant Teacher (Science)",
-        "Primary School: Assistant Teacher (Mathematics)",
-        "Cashier",
-        "Secondary School: Assistant Teacher (ICT)",
-        "Secondary School: Assistant Teacher (Bangla)",
-        "Principal (Secondary School)",
-        "Secondary School: Assistant Teacher Science (Physics)",
-        "Secondary School: Assistant Teacher (Mathematics)",
-        "Secondary School: Assistant Teacher (English)",
-        "Primary School: Assistant Teacher (General)",
-        "Secondary School: Assistant Teacher (Business Studies)",
-        "Secondary School: Assistant Teacher  Science (Biology)",
-        "Secondary School: Assistant Teacher(Physical Exercise/Physical Studies)",
-        "Principal (College)",
-        "Assistant Librarian",
-        "Primary School: Assistant Teacher (Bangla)",
-        "Secondary School: Assistant Teacher (Bengali)",
-        "College: Demonstrator (Chemistry)",
-        "Primary School: Assistant Teacher (Physical Education/Physical Training)",
-        "Secondary School: Assistant Teacher Science (Chemistry)",
-        "Secondary School: Assistant Teacher (Islamic Studies)",
-        "Primary School: Assistant Teacher (Islamic Studies)",
-        "Secondary School: Assistant Teacher (Hindu Religious Studies)",
-        "Secondary School: Assistant Teacher (Social Science)",
-        "Secondary School  Assistant Teacher Science (Biology)",
-        "Principal (Lower Secondary School)"
       ],
       "category": "job"
     },
@@ -900,73 +871,6 @@
         "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Tangail Dvn)",
         "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Mymensingh Dvn)",
         "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Circle Office)"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "publishedAt": "2026-11-26",
-      "deadline": "2026-12-25",
-      "vacancies": 178,
-      "positions": 8,
-      "jobTitles": [
-        "Office Support Staff",
-        "Health Assistant",
-        "Store Keeper",
-        "Ward Master",
-        "Entomological Technician",
-        "Cold Chain Technician",
-        "Office Assistant-cum-Computer Typist",
-        "Statistician"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Inland Water Transport Corporation BIWTC",
-      "organization": "Bangladesh Inland Water Transport Corporation BIWTC",
-      "url": "https://biwtc.teletalk.com.bd/",
-      "publishedAt": "2026-11-25",
-      "deadline": "2026-12-24",
-      "vacancies": 33,
-      "positions": 4,
-      "jobTitles": [
-        "Linegang Lascar",
-        "2nd Class Master",
-        "1st Class Master",
-        "Deputy Marine Superintendent"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
-      "organization": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
-      "url": "http://divcombsl.teletalk.com.bd/",
-      "publishedAt": "2026-11-25",
-      "deadline": "2026-12-24",
-      "vacancies": 11,
-      "positions": 4,
-      "jobTitles": [
-        "Cleaner",
-        "Security Guard",
-        "Office Assistant",
-        "Office Assistant-cum-Computer Typist"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Export Processing Zones Authority(BEPZA)",
-      "organization": "Bangladesh Export Processing Zones Authority(BEPZA)",
-      "url": "https://bepza.teletalk.com.bd/",
-      "publishedAt": "2026-11-24",
-      "deadline": "2026-12-24",
-      "vacancies": 332,
-      "positions": 3,
-      "jobTitles": [
-        "Office Sohayok",
-        "Security Guard",
-        "Security Officer"
       ],
       "category": "job"
     }

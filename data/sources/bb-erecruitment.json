@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-21T15:33:12.663Z",
+  "fetchedAt": "2026-12-28T02:07:03.735Z",
   "notices": [
+    {
+      "title": "Circular regarding extension of Application and Payment deadline for the post of Assistant Director of Bangladesh Bank (Job ID- 332)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261224_bb_100_1798090804.pdf",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-14",
+      "category": "exam"
+    },
+    {
+      "title": "Primarily selected candidate (2nd Phase) for the post of Security Officer of SPCBL. (Job ID- 284)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261223_spcbl_471_1798013866.pdf",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-23",
+      "category": "result"
+    },
     {
       "title": "Circular regarding the result of Standard Aptitude Test for the post of Data Entry/Control Operator (IT) of Bangladesh Bank (Job ID: 327)",
       "organization": "Bangladesh Bank",
@@ -36,20 +52,61 @@
       "category": "exam"
     },
     {
-      "title": "Circular regarding issuance of offer letter for the post of Assistant Director (Eng-Mechanical) in Bangladesh Bank. (Job Id- 270)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261202_bb_94_1796213332.pdf",
-      "publishedAt": "2026-12-02",
-      "deadline": "2026-12-24",
-      "category": "other"
-    },
-    {
       "title": "Circular for the post of Assistant Director of Bangladesh Bank.",
       "organization": "Bangladesh Bank",
       "url": "https://erecruitment.bb.org.bd/career/20261126_bb_90_1795696310.pdf",
       "publishedAt": "2026-11-26",
       "deadline": "2026-12-30",
       "category": "job"
+    },
+    {
+      "title": "Written Test result and schedule of viva voce for the post of SO (Law) (9th Grade, Job ID: 25116) of 03 Banks/FI.",
+      "url": "https://erecruitment.bb.org.bd/career/20261224_bscs_397_1798110183.pdf",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05",
+      "category": "viva"
+    },
+    {
+      "title": "Written Test result and schedule of viva voce for the post of Assistant Maintenance Engineer/Assistant Engineer (IT)- 5 Banks (Job ID: 25107)",
+      "url": "https://erecruitment.bb.org.bd/career/20261224_bscs_398_1798110331.pdf",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-07",
+      "category": "viva"
+    },
+    {
+      "title": "List of primarily selected candidates For Viva Voce & Schedule of Viva Voce for the post of Sub-Assistant Engineer(Civil)-(Job ID: 25115) of 1 Banks and 01 financial Institution.",
+      "url": "https://erecruitment.bb.org.bd/career/20261223_bscs_393_1798008610.pdf",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-07",
+      "category": "viva"
+    },
+    {
+      "title": "Regarding expelled candidates for carrying mobile phone in the exam hall for the Post of Officer (General) (Job ID: 26102) of 07 Banks and 2 FIs",
+      "url": "https://erecruitment.bb.org.bd/career/20261223_bscs_394_1798021484.pdf",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-31",
+      "category": "exam"
+    },
+    {
+      "title": "MCQ Test Result and Schedule of Written Test for the Post of Officer (General) (Grade-10, Job ID: 26102) of 07 Banks & 02 FIs",
+      "url": "https://erecruitment.bb.org.bd/career/20261223_bscs_395_1798027601.pdf",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-09",
+      "category": "exam"
+    },
+    {
+      "title": "Regarding correction of CV for the applicants of Assistant Engineer (Textile) (Job Id:26115); Assistant Engineer (Architecture) (Job ID-26117); Sub-Assistant Engineer (Architecture) (Job ID-26123) & Sub-Assistant Engineer (Textile) (Job ID-26124) of 2 Banks.",
+      "url": "https://erecruitment.bb.org.bd/career/20261222_bscs_1_1797915312.pdf",
+      "publishedAt": "2026-12-22",
+      "deadline": "2027-01-05",
+      "category": "other"
+    },
+    {
+      "title": "Submission of Corrected Photo/Signature/Photo and Signature for Candidates applied to the post of Senior Officer(IT)/MIS and Officer (IT), or both.",
+      "url": "https://erecruitment.bb.org.bd/career/20261222_bscs_392_1797921326.pdf",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29",
+      "category": "other"
     },
     {
       "title": "List of primarily selected candidates For Viva Voce & Schedule of Viva Voce for the post of Senior Officer (Audit) (Grade- 09) (Job ID: 25118) of Agrani Bank PLC.",
@@ -105,13 +162,6 @@
       "url": "https://erecruitment.bb.org.bd/career/20261130_bscs_1_1796032700.pdf",
       "publishedAt": "2026-11-30",
       "deadline": "2026-12-30",
-      "category": "result"
-    },
-    {
-      "title": "List of primarily selected candidates (2nd phase) for the post of Officer (G) (Grade-10, Job ID: 10221) of 08 Banks/FIs.",
-      "url": "https://erecruitment.bb.org.bd/career/20261125_bscs_1_1795595703.pdf",
-      "publishedAt": "2026-11-25",
-      "deadline": "2026-12-25",
       "category": "result"
     },
     {
