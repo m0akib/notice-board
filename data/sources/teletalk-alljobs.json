@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-28T02:07:04.237Z",
+  "fetchedAt": "2026-12-28T13:47:22.535Z",
   "notices": [
+    {
+      "title": "Bangladesh Inland Water Transport Corporation BIWTC",
+      "organization": "Bangladesh Inland Water Transport Corporation BIWTC",
+      "url": "https://biwtc.teletalk.com.bd/",
+      "publishedAt": "2026-12-29",
+      "deadline": "2027-01-28",
+      "vacancies": 132,
+      "positions": 2,
+      "jobTitles": [
+        "Security Guard",
+        "Driver"
+      ],
+      "category": "job"
+    },
     {
       "title": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
       "organization": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
@@ -762,20 +776,6 @@
         "Credit Checking-cum Sairat Assistant",
         "Nazir Cum-Cashier",
         "Office Assistant Cum Computer Typist"
-      ],
-      "category": "job"
-    },
-    {
-      "title": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT)",
-      "organization": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT)",
-      "url": "https://sylvat.teletalk.com.bd/",
-      "publishedAt": "2026-12-06",
-      "deadline": "2026-12-28",
-      "vacancies": 2,
-      "positions": 2,
-      "jobTitles": [
-        "Office Assistant Cum Computer Typist",
-        "Computer Operator"
       ],
       "category": "job"
     },
