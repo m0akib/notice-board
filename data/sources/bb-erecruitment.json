@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-28T13:47:21.745Z",
+  "fetchedAt": "2026-12-29T14:09:22.139Z",
   "notices": [
+    {
+      "title": "Circular regarding Result of Preliminary Test and Schedule of Written Exam for the post of \"Assistant Director (ICT)\", Bangladesh Bank",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261229_bb_102_1798550037.pdf",
+      "publishedAt": "2026-12-29",
+      "deadline": "2027-01-15",
+      "category": "exam"
+    },
     {
       "title": "Circular regarding extension of Application and Payment deadline for the post of Assistant Director of Bangladesh Bank (Job ID- 332)",
       "organization": "Bangladesh Bank",
@@ -60,6 +68,20 @@
       "category": "job"
     },
     {
+      "title": "List of Primarily Selected Candidate for the Post of Sub-Assistant Engineer (Electrical) (Grade-10, Job ID: 25113) of Sonali Bank PLC.",
+      "url": "https://erecruitment.bb.org.bd/career/20261229_bscs_402_1798544090.pdf",
+      "publishedAt": "2026-12-29",
+      "deadline": "2027-01-29",
+      "category": "result"
+    },
+    {
+      "title": "List of Primarily Selected Candidate for the Post of Chief Maintenance Engineer (3rd Grade, Job ID: 25110) of Probashi Kllyan Bank.",
+      "url": "https://erecruitment.bb.org.bd/career/20261229_bscs_401_1798538688.pdf",
+      "publishedAt": "2026-12-29",
+      "deadline": "2027-01-31",
+      "category": "result"
+    },
+    {
       "title": "List of primarily selected candidates for the post of Officer (Cash) (Grade-10) (Job ID: 25103) of 7 Banks.",
       "url": "https://erecruitment.bb.org.bd/career/20261228_bscs_399_1798439912.pdf",
       "publishedAt": "2026-12-28",
@@ -102,17 +124,17 @@
       "category": "viva"
     },
     {
-      "title": "Submission of Corrected Photo/Signature/Photo and Signature for Candidates applied to the post of Senior Officer(IT)/MIS and Officer (IT), or both.",
-      "url": "https://erecruitment.bb.org.bd/career/20261222_bscs_392_1797921326.pdf",
-      "publishedAt": "2026-12-22",
-      "deadline": "2026-12-29",
-      "category": "other"
-    },
-    {
       "title": "Regarding correction of CV for the applicants of Assistant Engineer (Textile) (Job Id:26115); Assistant Engineer (Architecture) (Job ID-26117); Sub-Assistant Engineer (Architecture) (Job ID-26123) & Sub-Assistant Engineer (Textile) (Job ID-26124) of 2 Banks.",
       "url": "https://erecruitment.bb.org.bd/career/20261222_bscs_1_1797915312.pdf",
       "publishedAt": "2026-12-22",
       "deadline": "2027-01-05",
+      "category": "other"
+    },
+    {
+      "title": "Submission of Corrected Photo/Signature/Photo and Signature for Candidates applied to the post of Senior Officer(IT)/MIS and Officer (IT), or both.",
+      "url": "https://erecruitment.bb.org.bd/career/20261222_bscs_392_1797921326.pdf",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29",
       "category": "other"
     },
     {
